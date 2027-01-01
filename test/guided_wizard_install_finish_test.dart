@@ -323,6 +323,9 @@ void main() {
       expect(find.text('Installed'), findsNWidgets(3));
       expect(find.text('Retry'), findsNothing);
       expect(find.textContaining('tap Bike Status'), findsOneWidget);
+      // Grupetto alone gets no SmartSpin2k steps.
+      expect(find.textContaining('Tap Show metrics'), findsOneWidget);
+      expect(find.textContaining('SmartSpin2k'), findsNothing);
       expect(find.textContaining('Lawnchair Landscape Rotation'), findsNothing);
       expect(adb.defaultLauncher, 'com.onepeloton.Launcher/.MainActivity');
       final setHome = find.text('Set Bike Studio as Default Home Screen');
@@ -847,6 +850,7 @@ void main() {
         preExistingInstalledPackages: const {
           'app.lawnchair',
           'com.spop.poverlay',
+          'com.ss2k.companion',
           'com.google.android.tts',
           'org.afferfree',
         },
