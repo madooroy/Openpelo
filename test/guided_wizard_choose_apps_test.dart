@@ -12,6 +12,7 @@ import 'package:openpelo/services/adb_service.dart';
 import 'package:openpelo/services/config_service.dart';
 import 'package:openpelo/services/usb_diagnostics.dart';
 import 'package:openpelo/theme/app_theme.dart';
+import 'package:openpelo/widgets/wizard/wizard_step_install_finish.dart';
 
 class _ChooseAppsAdb extends AdbService {
   _ChooseAppsAdb() : super(onLog: (_, _) {});
@@ -525,8 +526,13 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('Skip to Quick Setup'));
       await tester.pumpAndSettle();
-      expect(find.text('Step 4: Install & Quick Setup'), findsOneWidget);
-      expect(find.text('1. Set Default Home Screen'), findsNothing);
+      expect(find.byType(WizardStepInstallFinish), findsOneWidget);
+      await tester.ensureVisible(find.text('More setup options'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('More setup options'));
+      await tester.pumpAndSettle();
+      expect(find.text('Wireless Connection (Optional)'), findsOneWidget);
+      expect(find.text('Set Default Home Screen'), findsNothing);
 
       Future<void> tapStep(String title) async {
         await tester.ensureVisible(find.text(title));
@@ -538,7 +544,7 @@ void main() {
       // The same tablet can return to its own session.
       await tapStep('Connect Peloton');
       await tapStep('Install & Quick Setup');
-      expect(find.text('Step 4: Install & Quick Setup'), findsOneWidget);
+      expect(find.byType(WizardStepInstallFinish), findsOneWidget);
 
       await tapStep('Connect Peloton');
       final other = DeviceModel(
@@ -555,7 +561,7 @@ void main() {
       provider.notifyListeners();
       await tester.pump();
       await tapStep('Install & Quick Setup');
-      expect(find.text('Step 4: Install & Quick Setup'), findsNothing);
+      expect(find.byType(WizardStepInstallFinish), findsNothing);
     },
   );
 
