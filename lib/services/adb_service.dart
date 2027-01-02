@@ -1803,6 +1803,8 @@ class AdbService {
     if (RegExp(r'\bRB1V', caseSensitive: false).hasMatch(device.name ?? '')) {
       return true;
     }
+    // OpenPelo running on the tablet has no ADB to ask with.
+    if (device.transport == 'local') return false;
     try {
       // No timeout: on Android, one would close the whole connection.
       final result = await runAdbCommand(

@@ -177,3 +177,26 @@ bool isCustomThirdPartyLauncher(
   }
   return false;
 }
+
+/// Whether the rider already chose a home screen app of their own.
+/// [launchers] are the Home activities the tablet reports.
+bool hasCustomLauncher({
+  required List<Map<String, String>> launchers,
+  required Set<String> installedPackages,
+  required Set<String> catalogLauncherPackages,
+  required Set<String> nonSystemPackages,
+}) =>
+    launchers.any(
+      (launcher) => isCustomThirdPartyLauncher(
+        launcher['package'] ?? '',
+        catalogLauncherPackages: catalogLauncherPackages,
+        nonSystemPackages: nonSystemPackages,
+      ),
+    ) ||
+    // Only known launchers count here: these also include other apps.
+    {...installedPackages, ...nonSystemPackages}.any(
+      (package) => isCustomThirdPartyLauncher(
+        package,
+        catalogLauncherPackages: catalogLauncherPackages,
+      ),
+    );
