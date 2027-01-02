@@ -1,0 +1,74 @@
+Generating 3,072 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 3,650 days
+	for: CN=Local Direct Probe
+Expansion {'ExpansionSha256': '07166be6e780f9ba3bceccd948f995690d971469111d71860f69298f4b09c046', 'ExpansionBytes': 1048868, 'AssetsSha256': 'ebacb39f48fdad3fbe967a936582ed9bebc51b163c22b7581d03db5e65a95bf5', 'AssetsBytes': 1048592}
+Signer SHA-256 981d2c03832ea4c38cfc4180786d463055cac6568cbfbb01643b3a6faa5b13ee
+Game storage key ae1b072f6eac9b0d16c930650a67bd10133064b0e440ada404a38cc5727aa50f
+/home/runner/work/Openpelo/Openpelo/pd/.local/direct-probe/DirectProbe.apk 29067 6d8111c7569440a73a65bd85f354f3caafb846321a59b6f2fd8f8b1c88876f71
+/home/runner/work/Openpelo/Openpelo/pd/.local/direct-probe/main.1.org.example.directprobe.obb 1048868 07166be6e780f9ba3bceccd948f995690d971469111d71860f69298f4b09c046
+/home/runner/work/Openpelo/Openpelo/pd/.local/direct-probe/PeloDrive.img 17891328 333756ebfb10cd93aa05ae21b3e3051da26ffad1b8633075b8e8354c25eb81d4
+Downloading https://services.gradle.org/distributions/gradle-9.3.1-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%.............100%
+
+Welcome to Gradle 9.3.1!
+
+Here are the highlights of this release:
+ - Test reporting improvements
+ - Error and warning improvements
+ - Build authoring improvements
+
+For more details see https://docs.gradle.org/9.3.1/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :usb:generateUsbAdapter
+> Task :usb:generateUsbGuestFiles
+> Task :usb:usbNotices
+> Task :usb:usbResources
+> Task :usb:usbSources
+> Task :usb:preBuild
+> Task :usb:usbIndex
+> Task :usb:preDebugBuild
+> Task :usb:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :usb:generateDebugBuildConfig
+> Task :usb:generateDebugResources
+> Task :usb:packageDebugResources
+> Task :usb:processDebugNavigationResources
+> Task :usb:generateDebugAssets UP-TO-DATE
+> Task :usb:javaPreCompileDebug
+> Task :usb:mergeDebugAssets
+> Task :usb:parseDebugLocalResources
+> Task :usb:desugarDebugFileDependencies
+> Task :usb:compressDebugAssets
+> Task :usb:checkDebugAarMetadata
+> Task :usb:mapDebugSourceSetPaths
+> Task :usb:generateDebugRFile
+> Task :usb:compileDebugNavigationResources
+> Task :usb:compileDebugKotlin NO-SOURCE
+> Task :usb:compileDebugJavaWithJavac
+> Task :usb:createDebugCompatibleScreenManifests
+> Task :usb:extractDeepLinksDebug
+> Task :usb:mergeDebugResources
+> Task :usb:processDebugMainManifest
+> Task :usb:processDebugManifest
+> Task :usb:processDebugJavaRes NO-SOURCE
+> Task :usb:processDebugManifestForPackage
+> Task :usb:checkDebugDuplicateClasses
+> Task :usb:mergeDebugJniLibFolders
+> Task :usb:mergeDebugJavaResource
+> Task :usb:processDebugResources
+> Task :usb:mergeExtDexDebug
+> Task :usb:dexBuilderDebug
+> Task :usb:mergeLibDexDebug
+> Task :usb:mergeDebugGlobalSynthetics
+> Task :usb:mergeDebugNativeLibs
+> Task :usb:mergeProjectDexDebug
+> Task :usb:validateSigningDebug
+> Task :usb:writeDebugAppMetadata
+> Task :usb:writeDebugSigningConfigVersions
+> Task :usb:stripDebugDebugSymbols
+> Task :usb:packageDebug
+> Task :usb:createDebugApkListingFileRedirect
+> Task :usb:assembleDebug
+
+BUILD SUCCESSFUL in 41s
+42 actionable tasks: 42 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.3.1/userguide/configuration_cache_enabling.html

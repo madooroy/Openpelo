@@ -1,0 +1,63 @@
+android ['10', 'x86_64,x86', '4.14.175-gdbec1739']
+
+volumes ['private mounted null', 'public:253,80 mounted 0000-0000', 'emulated mounted null', ''] -> 0000-0000
+Performing Streamed Install
+Success
+
+  shot out/01-first-open.png
+  text: PeloDrive | Running (0) | About | Choose a drive | PeloDrive reads FAT32 and exFAT directly, even when Android can’t mount the drive. | Connect a drive to a USB data port, then tap Refresh drives. | Refresh drives | Drive diagnostics | Set up a USB drive | On a computer, copy standalone APKs and any matching OBB files to the drive root or any folder. PeloDrive searches subfolders too. Select the drive and allow US | Android-mounted drives | These drives can also use Android’s storage service. Select one to use Add files or Scan folder, or copy apps to its Library folder from a computer. | SDCARD    ·    0000-0000 | Android/data/org.pelodrive.app/files/PeloDrive/Library
+
+== open drive
+pd/.local/direct-probe/PeloDrive.img: 1 file pushed, 0 skipped. 145.3 MB/s (17891328 bytes in 0.117s)
+
+  shot out/02-drives.png
+  text: PeloDrive | Running (0) | About | Choose a drive | PeloDrive reads FAT32 and exFAT directly, even when Android can’t mount the drive. | PeloDrive.img · SDCARD | Direct USB    ·    Access granted | Open drive | Refresh drives | Drive diagnostics | Set up a USB drive | On a computer, copy standalone APKs and any matching OBB files to the drive root or any folder. PeloDrive searches subfolders too. Select the drive and allow US | Android-mounted drives | These drives can also use Android’s storage service. Select one to use Add files or Scan folder, or copy apps to its Library folder from a computer. | SDCARD    ·    0000-0000 | Android/data/org.pelodrive.app/files/PeloDrive/Library
+tap PeloDrive.img · SDCARD
+  shot out/03-library.png
+  text: PeloDrive | Running (0) | About | exFAT test image · PELO TEST | Direct USB connected    ·    6.9 MiB free | Drive diagnostics | Refresh | Change drive | USB library | 1 app | Open keeps changes in memory until you close the app. For USB saves, choose Details. | D | Details | Direct Probe | Ready on USB | Open
+RESULT open drive ok
+
+== n0
+tap PeloDrive.img · SDCARD
+launch 0 same PeloDrive -> FAIL (7) 49.8s
+tap P
+  shot out/04-menu.png
+  text: PeloDrive | Switch apps without closing this one. Closing may lose unsaved work. | RUNNING APPS | KEEP OPEN | CLOSE APP
+tap CLOSE APP
+RESULT n0 ok
+
+== n1
+RESULT n1 FAILED TypeError("'NoneType' object is not subscriptable")
+
+== n2
+RESULT n2 FAILED TypeError("'NoneType' object is not subscriptable")
+
+== n3
+RESULT n3 FAILED TypeError("'NoneType' object is not subscriptable")
+
+== s4
+tap PeloDrive.img · SDCARD
+launch 4 after force stop -> FAIL (7) 50.1s
+tap P
+  shot out/05-menu.png
+  text: PeloDrive | Switch apps without closing this one. Closing may lose unsaved work. | RUNNING APPS | KEEP OPEN | CLOSE APP
+tap CLOSE APP
+RESULT s4 ok
+
+== s5
+tap PeloDrive.img · SDCARD
+launch 5 after force stop -> FAIL (7) 49.1s
+tap P
+  shot out/06-menu.png
+  text: PeloDrive | Switch apps without closing this one. Closing may lose unsaved work. | RUNNING APPS | KEEP OPEN | CLOSE APP
+tap CLOSE APP
+RESULT s5 ok
+
+== s6
+tap PeloDrive.img · SDCARD
+launch 6 after force stop -> FAIL (7) 49.2s
+tap P
+  shot out/07-menu.png
+  text: PeloDrive | Switch apps without closing this one. Closing may lose unsaved work. | RUNNING APPS | KEEP OPEN | CLOSE APP
+tap CLOSE APP
+RESULT s6 ok

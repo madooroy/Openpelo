@@ -1,0 +1,295 @@
+--------- beginning of main
+01-02 18:49:00.608  2074  7221 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+01-02 18:49:00.613  2074  2512 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+01-02 18:49:00.617  2074  7216 I LogUtils: [Places]: ?: PlacesBleScanner stop() [CONTEXT service_id=253 ]
+01-02 18:49:00.618  2074  2074 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+01-02 18:49:00.618  2074  2074 I BeaconBle: Scan canceled successfully. [CONTEXT service_id=111 ]
+01-02 18:49:00.621  2074  7216 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+01-02 18:49:00.633  2074  3279 W GCoreFlp: No location to return for getLastLocation()
+01-02 18:49:00.677  2074  7219 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+01-02 18:49:00.684  2074  7221 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+01-02 18:49:00.689  2074  2074 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+--------- beginning of system
+01-02 18:49:01.080  1925  1925 W Telecom : Logging: Stale Sessions Cleaned:
+01-02 18:49:01.080  1925  1925 W Telecom : CM.CCCR@AD0
+01-02 18:49:01.080  1925  1925 W Telecom : 	CM.CCCR->CM.UECNT@AD0
+01-02 18:49:01.080  1925  1925 W Telecom : 		CM.CCCR->CM.UECNT@AD0
+01-02 18:49:01.080  1925  1925 W Telecom : 			CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@AD0
+01-02 18:49:02.178  7263  7263 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 18:49:02.179  7263  7263 I AndroidRuntime: Using default boot image
+01-02 18:49:02.179  7263  7263 I AndroidRuntime: Leaving lock profiling enabled
+01-02 18:49:02.180  7263  7263 I app_process: Core platform API reporting enabled, enforcing=false
+01-02 18:49:02.207  7263  7263 D ICU     : Time zone APEX file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+01-02 18:49:02.209  7263  7263 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-02 18:49:02.211  7263  7263 I app_process: The ClassLoaderContext is a special shared library.
+01-02 18:49:02.211  7263  7263 I app_process: The ClassLoaderContext is a special shared library.
+01-02 18:49:02.216  7263  7263 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+01-02 18:49:02.218  7263  7263 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-02 18:49:02.223  1925  1925 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+01-02 18:49:03.228  2267  4957 W ChimeraConfigurator: Error syncing flags: qoq: COMMIT_TIMEOUT
+01-02 18:49:03.228  2267  4957 I ChmraDebugLogger: [79] COMMIT_TIMEOUT
+01-02 18:49:03.232  2267  4957 I ChmraDebugLogger: [52] null
+01-02 18:49:03.239  2267  4957 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43200] seconds from now (1798915743239)
+01-02 18:49:03.243  2267  3969 W gle.android.gm: Long monitor contention with owner [com.google.android.gms.chimera.GmsIntentOperationService$ChimeraService-Executor] processing qlx for action com.google.android.chimera.container.REQUESTED_FEATURES_CHANGED (4957) at void java.lang.Thread.sleep(java.lang.Object, long, int)(Thread.java:-2) waiters=0 in boolean qmo.a(int, qmh, java.util.List, qmn) for 5.995s
+01-02 18:49:03.243  2267  3969 I ChimeraConfigurator: Starting update, reason: 1 urgentFeatures: 
+01-02 18:49:03.253  7263  7263 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1f746; boundsInParent: Rect(0, 0 - 125, 0); boundsInScreen: Rect(106, 405 - 231, 405); packageName: org.pelodrive.app; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+01-02 18:49:03.253  7263  7263 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2190f; boundsInParent: Rect(0, 0 - 292, 0); boundsInScreen: Rect(328, 471 - 620, 471); packageName: org.pelodrive.app; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+01-02 18:49:03.255  7263  7263 W AccessibilityNodeInfoDumper: Fetch time: 7ms
+01-02 18:49:03.255  1925  3128 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@2e2311b
+01-02 18:49:03.256  1925  1925 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+01-02 18:49:03.260  7263  7263 D AndroidRuntime: Shutting down VM
+01-02 18:49:03.264  2267  3969 I ChmraDebugLogger: [52] null
+01-02 18:49:03.268  2267  3969 W ChimeraConfigService: Retry attempt was throttled.
+01-02 18:49:03.270  2267  3969 I ChimeraConfigService: Scheduling checkin every 43200 seconds, with flex of 1800 seconds
+01-02 18:49:03.305  1686  1686 W audio_hw_generic: Not supplying enough data to HAL, expected position 966542 , only wrote 829555
+01-02 18:49:03.351  7283  7283 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 18:49:03.352  7283  7283 I AndroidRuntime: Using default boot image
+01-02 18:49:03.352  7283  7283 I AndroidRuntime: Leaving lock profiling enabled
+01-02 18:49:03.353  7283  7283 I app_process: Core platform API reporting enabled, enforcing=false
+01-02 18:49:03.378  7283  7283 D ICU     : Time zone APEX file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+01-02 18:49:03.380  7283  7283 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-02 18:49:03.383  7283  7283 I app_process: The ClassLoaderContext is a special shared library.
+01-02 18:49:03.383  7283  7283 I app_process: The ClassLoaderContext is a special shared library.
+01-02 18:49:03.389  7283  7283 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+01-02 18:49:03.391  7283  7283 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-02 18:49:04.410  7283  7283 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1f750; boundsInParent: Rect(0, 0 - 125, 0); boundsInScreen: Rect(106, 405 - 231, 405); packageName: org.pelodrive.app; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+01-02 18:49:04.410  7283  7283 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@21919; boundsInParent: Rect(0, 0 - 292, 0); boundsInScreen: Rect(328, 471 - 620, 471); packageName: org.pelodrive.app; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+01-02 18:49:04.412  7283  7283 W AccessibilityNodeInfoDumper: Fetch time: 3ms
+01-02 18:49:03.396  1925  1925 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+01-02 18:49:04.412  1925  4666 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@65e19fc
+01-02 18:49:04.413  1925  1925 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+01-02 18:49:04.416  7283  7283 D AndroidRuntime: Shutting down VM
+01-02 18:49:04.480  7299  7299 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 18:49:04.481  7299  7299 I AndroidRuntime: Using default boot image
+01-02 18:49:04.481  7299  7299 I AndroidRuntime: Leaving lock profiling enabled
+01-02 18:49:04.482  7299  7299 I app_process: Core platform API reporting enabled, enforcing=false
+01-02 18:49:04.505  7299  7299 D ICU     : Time zone APEX file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+01-02 18:49:04.507  7299  7299 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-02 18:49:04.509  7299  7299 I app_process: The ClassLoaderContext is a special shared library.
+01-02 18:49:04.514  7299  7299 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+01-02 18:49:04.516  7299  7299 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 18:49:04.520  7299  7299 D AndroidRuntime: Shutting down VM
+01-02 18:49:04.531  1686  5761 W audio_hw_generic: Not supplying enough data to HAL, expected position 829607 , only wrote 829555
+01-02 18:49:04.552  7184  7213 I PeloDriveUSB: Direct game index verified. 2 files, 1048592 bytes available on demand.
+01-02 18:49:04.566  1925  2484 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=org.pelodrive.app/.runtime.UsbSlot (has extras)} from uid 10146
+01-02 18:49:04.569  1925  1946 E system_server: Invalid ID 0x00000000.
+01-02 18:49:04.577  1710  1844 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2052096
+01-02 18:49:04.587  1925  2484 W InputReader: Device has associated, but no associated display id.
+01-02 18:49:04.587  1925  2484 I chatty  : uid=1000(system) Binder:1925_A identical 18 lines
+01-02 18:49:04.587  1925  2484 W InputReader: Device has associated, but no associated display id.
+01-02 18:49:04.597  1679  1679 D Zygote  : Forked child process 7314
+01-02 18:49:04.599  1925  1952 I ActivityManager: Start proc 7314:org.pelodrive.app:guest/u0a146 for activity {org.pelodrive.app/org.pelodrive.app.runtime.UsbSlot}
+01-02 18:49:04.607  7314  7314 I drive.app:gues: Late-enabling -Xcheck:jni
+01-02 18:49:04.614  7314  7314 E drive.app:gues: Unknown bits set in runtime_flags: 0x8000
+01-02 18:49:04.614  7314  7314 W drive.app:gues: Unexpected CPU variant for X86 using defaults: x86_64
+01-02 18:49:04.624  1925  2484 W InputReader: Device has associated, but no associated display id.
+01-02 18:49:04.626  1925  2484 I chatty  : uid=1000(system) Binder:1925_A identical 28 lines
+01-02 18:49:04.626  1925  2484 W InputReader: Device has associated, but no associated display id.
+01-02 18:49:04.628  1925  1946 W InputReader: Device has associated, but no associated display id.
+01-02 18:49:04.628  1925  1946 I chatty  : uid=1000(system) android.anim identical 18 lines
+01-02 18:49:04.628  1925  1946 W InputReader: Device has associated, but no associated display id.
+01-02 18:49:04.629  1710  1844 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1314816
+01-02 18:49:04.644  7314  7314 D PeloDriveUSB: USB guest file adapter ready.
+01-02 18:49:04.647  7314  7314 W drive.app:gues: Unsupported class loader
+01-02 18:49:04.647  7314  7314 W drive.app:gues: Could not establish class loader context
+01-02 18:49:04.648  7314  7314 I PeloDriveUSB: Verified APK in memory. USB guest Application ready.
+01-02 18:49:04.648  7314  7314 D PeloDriveUSB: Creating the guest context.
+01-02 18:49:04.649  7314  7314 D PeloDriveUSB: Guest resources ready.
+01-02 18:49:04.651  7314  7337 E libprocessgroup: set_timerslack_ns write failed: Read-only file system
+01-02 18:49:04.651  1728  1963 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-02 18:49:04.652  1728  1963 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-02 18:49:04.654  7314  7314 D PeloDriveUSB: Creating the guest context.
+01-02 18:49:04.654  7314  7314 D PeloDriveUSB: Guest resources ready.
+01-02 18:49:04.655  7314  7339 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+01-02 18:49:04.640  7314  7314 W RenderThread: type=1400 audit(0.0:29): avc: denied { write } for name="property_service" dev="tmpfs" ino=7229 scontext=u:r:untrusted_app:s0:c146,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=org.pelodrive.app
+01-02 18:49:04.655  7314  7339 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+01-02 18:49:04.659  7184  7210 D EGL_emulation: eglMakeCurrent: 0x7077c44555e0: ver 3 0 (tinfo 0x7077c4418e00)
+01-02 18:49:04.665  1925  6370 D HostConnection: HostConnection::get() New Host Connection established 0x707768287ae0, tid 6370
+01-02 18:49:04.665  1925  6370 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 18:49:04.666  1925  6370 D EGL_emulation: eglCreateContext: 0x7077682888a0: maj 3 min 0 rcv 3
+01-02 18:49:04.666  1925  6370 D EGL_emulation: eglMakeCurrent: 0x7077682888a0: ver 3 0 (tinfo 0x70777578c0a0)
+01-02 18:49:04.673  7314  7314 I PeloDriveUSB: USB guest resumed.
+01-02 18:49:04.682  7314  7340 I DirectProbe: Checking Activity and Application · /PeloDrive/<session>
+01-02 18:49:04.682  7314  7340 I DirectProbe: Checking listFiles · dataES, tiles and maps/indoor
+01-02 18:49:04.690  7314  7339 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+01-02 18:49:04.711  7314  7339 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+01-02 18:49:04.713  7314  7339 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+01-02 18:49:04.745  7314  7340 I DirectProbe: Checking Deflated hello.txt · length and FileInputStream
+01-02 18:49:04.745  7314  7337 D HostConnection: HostConnection::get() New Host Connection established 0x7077c405d5c0, tid 7337
+01-02 18:49:04.746  7314  7340 I DirectProbe: Checking Stored track.bin · 1 MiB streamed byte check
+01-02 18:49:04.746  7314  7337 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 18:49:04.754  7314  7340 I DirectProbe: Checking RandomAccessFile · 128 KiB boundary, EOF and rewind
+01-02 18:49:04.761  7314  7340 I DirectProbe: Checking Activity and Application · files directory
+01-02 18:49:04.762  7314  7340 I DirectProbe: Checking files · exclusive create, write, close, read, rename and delete
+01-02 18:49:04.762  7314  7337 D EGL_emulation: eglCreateContext: 0x7077c405d7a0: maj 3 min 0 rcv 3
+01-02 18:49:04.763  1925  3461 V StorageManagerService: mountProxyFileDescriptorBridge
+01-02 18:49:04.977  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:04.977  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:05.039  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:05.039  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:05.551  2856  3110 I WorkerManager: dispose()
+01-02 18:49:05.552  2856  3110 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+01-02 18:49:05.621  2074  2074 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+01-02 18:49:06.892  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:06.892  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:06.893  2267  7278 I Vision  : Requesting optional module download of ocr.
+01-02 18:49:06.896  2267  7278 I Vision  : Checking for download completion for 150058 -- ocr
+01-02 18:49:06.898  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:06.898  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:06.898  2267  7278 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+01-02 18:49:07.679  1686  1686 W audio_hw_generic: Not supplying enough data to HAL, expected position 1105273 , only wrote 968365
+01-02 18:49:09.640  7314  7332 I drive.app:gues: Waiting for a blocking GC ProfileSaver
+01-02 18:49:11.640  1925  2920 W ActivityManager: Background start not allowed: service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService (has extras) } to com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService from pid=3975 uid=10131 pkg=com.google.android.apps.messaging startFg?=false
+01-02 18:49:11.640  3975  3975 W BugleDataModel: ActionExecutorImpl: Action started execution, but we can't guarantee it will complete, the app may be killed. Action: class com.google.android.apps.messaging.shared.datamodel.action.SelfParticipantsRefreshAction-SelfParticipantsRefreshAction:23688005
+01-02 18:49:11.640  3975  3975 W BugleDataModel: java.lang.IllegalStateException: Not allowed to start service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService (has extras) }: app is in background uid UidRecord{2cebf21 u0a131 CEM  bg:+1m52s791ms idle change:cached procs:2 seq(0,0,0)}
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:1616)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at android.app.ContextImpl.startService(ContextImpl.java:1571)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at android.content.ContextWrapper.startService(ContextWrapper.java:669)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at com.google.android.apps.messaging.shared.datamodel.action.execution.ActionExecutorImpl.e(SourceFile:107)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at com.google.android.apps.messaging.shared.datamodel.action.execution.ActionExecutorImpl.a(SourceFile:19)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at com.google.android.apps.messaging.shared.datamodel.action.execution.ActionExecutorImpl.a(SourceFile:16)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at dya.c(SourceFile:12)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at dyb.run(Unknown Source:2)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at android.os.Handler.handleCallback(Handler.java:883)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at android.os.Looper.loop(Looper.java:214)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at android.app.ActivityThread.main(ActivityThread.java:7356)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at java.lang.reflect.Method.invoke(Native Method)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+01-02 18:49:11.640  3975  3975 W BugleDataModel: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+01-02 18:49:14.569  1925  1945 W ActivityTaskManager: Launch timeout has expired, giving up wake lock!
+01-02 18:49:14.629  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:14.629  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:14.631  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:14.631  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:14.644  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:14.644  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:16.456  2267  2567 I CastDatabase: Saving the database
+01-02 18:49:16.459  2267  2567 I SQLiteCastStore: [CastNetworkInfo] saved: 0, skipped: 0, [CastDeviceInfo]: saved 0, skipped 0, [Paired Guest Mode DeviceInfo] saved: 0, skipped: 0. [ProbedNetworks]: saved 0, skipped: 0, [ProbedSocketAddress]: saved 0, skipped: 0, [Network-Device pairs]: saved: 0
+01-02 18:49:16.790  7384  7384 I debuggerd: libdebuggerd_client: started dumping process 7184
+01-02 18:49:16.791  1781  1781 I /system/bin/tombstoned: registered intercept for pid 7184 and type kDebuggerdNativeBacktrace
+01-02 18:49:16.791  7184  7184 I libc    : Requested dump for tid 7184 (g.pelodrive.app)
+01-02 18:49:16.804  7389  7389 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdNativeBacktrace
+01-02 18:49:16.804  1781  1781 I /system/bin/tombstoned: received crash request for pid 7184
+01-02 18:49:16.804  1781  1781 I /system/bin/tombstoned: found intercept fd 512 for pid 7184 and type kDebuggerdNativeBacktrace
+01-02 18:49:16.805  7389  7389 I crash_dump64: performing dump of process 7184 (target tid = 7184)
+01-02 18:49:16.904  2267  7392 I Vision  : Requesting optional module download of ocr.
+01-02 18:49:16.904  2267  7392 I Vision  : Checking for download completion for 160066 -- ocr
+01-02 18:49:16.910  7384  7384 I debuggerd: libdebuggerd_client: done dumping process 7184
+01-02 18:49:16.928  7395  7395 I debuggerd: libdebuggerd_client: started dumping process 7314
+01-02 18:49:16.928  1781  1781 I /system/bin/tombstoned: registered intercept for pid 7314 and type kDebuggerdNativeBacktrace
+01-02 18:49:16.928  7314  7314 E libc    : failed to connect to tombstoned: Permission denied
+01-02 18:49:16.920  7314  7314 W drive.app:guest: type=1400 audit(0.0:30): avc: denied { write } for name="tombstoned_crash" dev="tmpfs" ino=9127 scontext=u:r:untrusted_app:s0:c146,c256,c512,c768 tcontext=u:object_r:tombstoned_crash_socket:s0 tclass=sock_file permissive=0 app=org.pelodrive.app
+01-02 18:49:23.848  3772  4472 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+01-02 18:49:23.848  3772  3772 I Dialer  : RetryPolicy - discarding deferred status: configuration_state=4
+01-02 18:49:23.849  3772  3772 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+01-02 18:49:23.850  3772  3772 I Dialer  : VvmTaskReceiver - task received
+01-02 18:49:23.850  3772  3772 I Dialer  : VvmTaskReceiver - TaskExecutor already running
+01-02 18:49:23.850  3772  3772 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+01-02 18:49:23.850  3772  3772 I Dialer  : RetryPolicy - retry #2 for com.android.voicemail.impl.ActivationTask@f10834 queued, executing in 5000
+01-02 18:49:23.851  3772  3772 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@f10834 added
+01-02 18:49:23.851  3772  3772 I Dialer  : VvmTaskExecutor - minimal wait time:5000
+01-02 18:49:23.851  3772  3772 I Dialer  : VvmTaskExecutor - sleep for 5000 millis
+01-02 18:49:26.906  1925  1951 I ActivityManager: Killing 5480:com.google.android.setupwizard/u0a109 (adj 985): empty #17
+01-02 18:49:26.908  1925  1951 I ActivityManager: Killing 6450:com.google.android.apps.docs/u0a136 (adj 985): empty #18
+01-02 18:49:26.913  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:26.913  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:26.914  2267  7398 I Vision  : Requesting optional module download of ocr.
+01-02 18:49:26.914  2267  7398 I Vision  : Checking for download completion for 170076 -- ocr
+01-02 18:49:26.918  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:26.918  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:26.919  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:26.919  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:26.938  1781  1781 I /system/bin/tombstoned: intercept for pid 7314 and type kDebuggerdNativeBacktrace terminated: due to timeout
+01-02 18:49:26.938  7395  7395 E debuggerd: libdebuggerd_client: failed to read status response from tombstoned: timeout reached?
+01-02 18:49:26.955  7401  7401 I debuggerd: libdebuggerd_client: started dumping process 1590
+01-02 18:49:26.956  1781  1781 I /system/bin/tombstoned: registered intercept for pid 1590 and type kDebuggerdNativeBacktrace
+01-02 18:49:26.956  1590  1590 I libc    : Requested dump for tid 1590 (Binder:1590_2)
+01-02 18:49:26.958  1679  1679 I Zygote  : Process 6450 exited due to signal 9 (Killed)
+01-02 18:49:26.959  1679  1679 I Zygote  : Process 5480 exited due to signal 9 (Killed)
+01-02 18:49:26.962  7406  7406 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdNativeBacktrace
+01-02 18:49:26.962  1781  1781 I /system/bin/tombstoned: received crash request for pid 1590
+01-02 18:49:26.962  1781  1781 I /system/bin/tombstoned: found intercept fd 512 for pid 1590 and type kDebuggerdNativeBacktrace
+01-02 18:49:26.962  7406  7406 I crash_dump64: performing dump of process 1590 (target tid = 1590)
+01-02 18:49:26.968  7401  7401 I debuggerd: libdebuggerd_client: done dumping process 1590
+01-02 18:49:26.982  7412  7412 I debuggerd: libdebuggerd_client: started dumping process 1925
+01-02 18:49:26.982  1781  1781 I /system/bin/tombstoned: registered intercept for pid 1925 and type kDebuggerdJavaBacktrace
+01-02 18:49:26.982  1925  1934 I system_server: Thread[5,tid=1934,WaitingInMainSignalCatcherLoop,Thread*=0x7077c4071000,peer=0x12c80500,"Signal Catcher"]: reacting to signal 3
+01-02 18:49:26.982  1925  1934 I system_server: 
+01-02 18:49:26.991  1925  1953 I libprocessgroup: Successfully killed process cgroup uid 10109 pid 5480 in 83ms
+01-02 18:49:27.040  1925  1953 I libprocessgroup: Successfully killed process cgroup uid 10136 pid 6450 in 0ms
+01-02 18:49:27.055  1781  1781 I /system/bin/tombstoned: received crash request for pid 1925
+01-02 18:49:27.055  1781  1781 I /system/bin/tombstoned: found intercept fd 512 for pid 1925 and type kDebuggerdJavaBacktrace
+01-02 18:49:27.055  1925  1934 I system_server: Wrote stack traces to tombstoned
+01-02 18:49:27.060  7412  7412 I debuggerd: libdebuggerd_client: done dumping process 1925
+01-02 18:49:28.891  3772  4472 I Dialer  : VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@f10834
+01-02 18:49:28.891  3772  4472 I Dialer  : PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+01-02 18:49:28.913  6807  6822 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+01-02 18:49:28.914  3772  4472 I Dialer  : VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+01-02 18:49:28.914  3772  4472 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+01-02 18:49:28.919  6807  6822 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+01-02 18:49:28.921  2411  3635 I LocationAccessPolicy: Allowing com.android.dialer fine because it doesn't target API 29 yet. Please fix this app. Called from getServiceStateForSubscriber
+01-02 18:49:28.922  2411  3635 I LocationAccessPolicy: Allowing com.android.dialer coarse because it doesn't target API 29 yet. Please fix this app. Called from getServiceStateForSubscriber
+01-02 18:49:30.590  2856  6911 W GmsLocationProvider: Error removing location updates: 16
+01-02 18:49:35.607  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:35.607  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:36.919  2267  7445 I Vision  : Requesting optional module download of ocr.
+01-02 18:49:36.919  2267  7445 I Vision  : Checking for download completion for 180081 -- ocr
+01-02 18:49:42.824  2856  3110 W OpaSSRequestSender: Failed to get ZeroStatResponse from AssistantClientSyncWorker with error java.util.concurrent.TimeoutException
+01-02 18:49:46.922  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:46.922  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:46.926  2267  7477 I Vision  : Requesting optional module download of ocr.
+01-02 18:49:46.926  2267  7477 I Vision  : Checking for download completion for 190088 -- ocr
+01-02 18:49:46.926  1925  1950 E memtrack: Couldn't load memtrack module
+01-02 18:49:46.926  1925  1950 W android.os.Debug: failed to get memory consumption info: -1
+01-02 18:49:47.090  2267  7278 W ChimeraConfigurator: Error syncing flags: qoq: COMMIT_TIMEOUT
+01-02 18:49:47.090  2267  7278 I ChmraDebugLogger: [79] COMMIT_TIMEOUT
+01-02 18:49:47.093  2267  7278 I ChmraDebugLogger: [52] null
+01-02 18:49:47.093  2267  7278 W ChimeraConfigService: Retry attempt was throttled.
+01-02 18:49:53.898  1806  1806 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+01-02 18:49:53.973  1808  1808 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+01-02 18:49:54.130  1925  4666 I ActivityManager: Killing 6075:com.google.android.gms.ui/u0a118 (adj 985): empty #17
+01-02 18:49:54.178  1679  1679 I Zygote  : Process 6075 exited due to signal 9 (Killed)
+01-02 18:49:54.198  7314  7337 D EGL_emulation: eglMakeCurrent: 0x7077c405d7a0: ver 3 0 (tinfo 0x7077c4078e00)
+01-02 18:49:54.198  7314  7340 E DirectProbe: FAIL · files · exclusive create, write, close, read, rename and delete · java.io.IOException: I/O error
+01-02 18:49:54.198  7314  7340 I DirectProbe: Checking Nested save · mkdir, file operations and cleanup
+01-02 18:49:54.199  7314  7340 E DirectProbe: FAIL · Nested save · mkdir, file operations and cleanup · java.io.IOException: mkdir failed
+01-02 18:49:54.199  7314  7340 I DirectProbe: Checking Context directories · private and external folders
+01-02 18:49:54.199  7314  7340 E DirectProbe: FAIL · Context directories · private and external folders · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:49:54.199  7314  7340 I DirectProbe: Checking Saves · preferences and file agree across launches
+01-02 18:49:54.199  7314  7340 E DirectProbe: FAIL · Saves · preferences and file agree across launches · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:49:54.199  7314  7340 I DirectProbe: Checking SQLite · transaction, WAL and independent reader
+01-02 18:49:54.200  7314  7340 E DirectProbe: FAIL · SQLite · transaction, WAL and independent reader · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:49:54.200  7314  7340 I DirectProbe: Checking SQLite · no-backup directory, rollback and delete
+01-02 18:49:54.200  7314  7340 E DirectProbe: FAIL · SQLite · no-backup directory, rollback and delete · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:49:54.200  7314  7340 I DirectProbe: Checking Expansion · immutable dataES/tiles
+01-02 18:49:54.200  7314  7340 E DirectProbe: FAIL · Expansion · immutable dataES/tiles · java.io.IOException: Wrong length 0 for hello.txt
+01-02 18:49:54.200  7314  7340 I DirectProbe: Direct Probe · FAIL (7)
+01-02 18:49:54.200  7314  7340 I DirectProbe: PASS · Activity and Application · /PeloDrive/<session>
+01-02 18:49:54.200  7314  7340 I DirectProbe: PASS · listFiles · dataES, tiles and maps/indoor
+01-02 18:49:54.200  7314  7340 I DirectProbe: PASS · Deflated hello.txt · length and FileInputStream
+01-02 18:49:54.200  7314  7340 I DirectProbe: PASS · Stored track.bin · 1 MiB streamed byte check
+01-02 18:49:54.200  7314  7340 I DirectProbe: PASS · RandomAccessFile · 128 KiB boundary, EOF and rewind
+01-02 18:49:54.200  7314  7340 I DirectProbe: PASS · Activity and Application · files directory
+01-02 18:49:54.200  7314  7340 I DirectProbe: FAIL · files · exclusive create, write, close, read, rename and delete · java.io.IOException: I/O error
+01-02 18:49:54.200  7314  7340 I DirectProbe: FAIL · Nested save · mkdir, file operations and cleanup · java.io.IOException: mkdir failed
+01-02 18:49:54.200  7314  7340 I DirectProbe: FAIL · Context directories · private and external folders · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:49:54.200  7314  7340 I DirectProbe: FAIL · Saves · preferences and file agree across launches · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:49:54.200  7314  7340 I DirectProbe: FAIL · SQLite · transaction, WAL and independent reader · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:49:54.200  7314  7340 I DirectProbe: FAIL · SQLite · no-backup directory, rollback and delete · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:49:54.200  7314  7340 I DirectProbe: FAIL · Expansion · immutable dataES/tiles · java.io.IOException: Wrong length 0 for hello.txt
+01-02 18:49:54.205  1710  1844 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2052096
+01-02 18:49:54.206  1581  1581 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+01-02 18:49:54.206  7314  7337 W Gralloc3: mapper 3.x is not supported
+01-02 18:49:54.208  1925  1953 I libprocessgroup: Successfully killed process cgroup uid 10118 pid 6075 in 77ms
+01-02 18:49:54.210  7314  7337 D HostConnection: createUnique: call
+01-02 18:49:54.210  7314  7337 D HostConnection: HostConnection::get() New Host Connection established 0x70777806fe60, tid 7337
+01-02 18:49:54.210  7314  7337 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 18:49:54.210  7314  7337 D eglCodecCommon: allocate: Ask for block of size 0x1000
+01-02 18:49:54.211  7314  7337 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ffff4000 size 0x2000
+01-02 18:49:54.212  1710  1844 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2052096
+01-02 18:49:54.213  1710  1844 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2052096
+01-02 18:49:54.213  7314  7337 D EGL_emulation: eglMakeCurrent: 0x7077c405d7a0: ver 3 0 (tinfo 0x7077c4078e00)
+01-02 18:49:54.468  7314  7337 I OpenGLRenderer: Davey! duration=49776ms; Flags=1, IntendedVsync=137852540835, Vsync=137869207501, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=137869932120, AnimationStart=137869975570, PerformTraversalsStart=137870111980, DrawStart=187373865080, SyncQueued=187374676850, SyncStart=187375866010, IssueDrawCommandsStart=187375910310, SwapBuffers=187565163710, FrameCompleted=187630231250, DequeueBufferDuration=171000, QueueBufferDuration=422000, 
+01-02 18:49:54.469  7314  7314 I Choreographer: Skipped 2984 frames!  The application may be doing too much work on its main thread.
+01-02 18:49:54.484  1925  1950 I ActivityTaskManager: Displayed org.pelodrive.app/.runtime.UsbSlot: +49s905ms

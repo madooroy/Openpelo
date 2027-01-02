@@ -1,0 +1,38 @@
+> Task :usb:generateUsbGuestFiles UP-TO-DATE
+> Task :usb:usbNotices UP-TO-DATE
+> Task :usb:usbResources UP-TO-DATE
+> Task :usb:usbSources UP-TO-DATE
+> Task :usb:preBuild UP-TO-DATE
+> Task :usb:preDebugBuild UP-TO-DATE
+> Task :usb:generateDebugBuildConfig
+> Task :usb:generateDebugResources UP-TO-DATE
+> Task :usb:packageDebugResources UP-TO-DATE
+> Task :usb:processDebugNavigationResources UP-TO-DATE
+> Task :usb:parseDebugLocalResources UP-TO-DATE
+> Task :usb:generateDebugRFile UP-TO-DATE
+> Task :usb:compileDebugKotlin NO-SOURCE
+> Task :usb:javaPreCompileDebug UP-TO-DATE
+> Task :usb:compileDebugJavaWithJavac
+> Task :usb:checkDebugAarMetadata UP-TO-DATE
+> Task :usb:mapDebugSourceSetPaths UP-TO-DATE
+> Task :usb:compileDebugNavigationResources UP-TO-DATE
+> Task :usb:mergeDebugResources UP-TO-DATE
+> Task :usb:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :usb:extractDeepLinksDebug UP-TO-DATE
+> Task :usb:processDebugMainManifest
+> Task :usb:processDebugManifest
+> Task :usb:preDebugUnitTestBuild UP-TO-DATE
+> Task :usb:javaPreCompileDebugUnitTest
+> Task :usb:processDebugJavaRes NO-SOURCE
+> Task :usb:processDebugManifestForPackage
+> Task :usb:processDebugResources
+> Task :usb:bundleDebugClassesToRuntimeJar
+> Task :usb:bundleDebugClassesToCompileJar
+> Task :usb:compileDebugUnitTestKotlin NO-SOURCE
+> Task :usb:compileDebugUnitTestJavaWithJavac
+> Task :usb:processDebugUnitTestJavaRes NO-SOURCE
+> Task :usb:testDebugUnitTest
+
+BUILD SUCCESSFUL in 5s
+27 actionable tasks: 11 executed, 16 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.3.1/userguide/configuration_cache_enabling.html
