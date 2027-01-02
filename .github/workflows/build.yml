@@ -1,0 +1,42 @@
+name: Build
+on: {workflow_dispatch: }
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6
+        with: {repository: doudar/PeloDrive, ref: 681d9ce7, path: pd, persist-credentials: false}
+        continue-on-error: true
+      - run: |
+          [ -d pd/usb ] || { rm -rf pd; git clone -q https://github.com/doudar/PeloDrive pd; }
+          cd pd; git checkout -q 681d9ce && git log --oneline -1
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: '21'}
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-36" "build-tools;36.0.0" "ndk;28.2.13676358" >/dev/null
+      - run: |
+          cd pd; chmod +x gradlew
+          P=.local/direct-probe
+          (python3 -B tests/fixtures/DirectProbe/build.py && python3 -B tests/build_usb_host.py --apk $P/DirectProbe.apk --obb $P/main.1.org.example.directprobe.obb) > ../out/build.log 2>&1 || { tail -60 ../out/build.log; exit 1; }
+          ls -la $P usb/build/outputs/apk/debug
+      - run: cd pd && ./gradlew :usb:testDebugUnitTest > ../out/unit.log 2>&1; tail -15 ../out/unit.log
+        continue-on-error: true
+      - uses: reactivecircus/android-emulator-runner@v2
+        continue-on-error: true
+        with:
+          api-level: 29
+          arch: x86_64
+          target: google_apis
+          ram-size: 4096M
+          sdcard-path-or-size: 2048M
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
+          script: python3 -u check.py
+      - if: always()
+        run: |
+          git config user.name x; git config user.email x@x
+          git add -f out; git commit -qm results; git push -q origin HEAD:pelodrive-check
