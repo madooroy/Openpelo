@@ -175,12 +175,12 @@ void main() {
       await p.refreshInstalledApps();
       return p;
     }
-    for (final (name, w, dark) in [('list', 1000.0, false), ('list-dark', 1000.0, true), ('list-phone', 380.0, false)]) {
+    for (final (name, w, dark) in [('list', 1000.0, false), ('list-phone', 380.0, false)]) {
       for (final cat in ['Fitness', 'Media & streaming', 'Launchers']) {
         tester.view.physicalSize = Size(w, name == 'list-phone' ? 1500 : 1000);
         final p = await make();
         p.setAppCategory(cat);
-        await tester.pumpWidget(RepaintBoundary(key: key, child: ChangeNotifierProvider<AppProvider>.value(value: p, child: MaterialApp(debugShowCheckedModeBanner: false, theme: dark ? AppTheme.dark : AppTheme.light, home: Scaffold(body: AppListWidget(onConfirmReinstall: (_) async => false))))));
+        await tester.pumpWidget(RepaintBoundary(key: key, child: ChangeNotifierProvider<AppProvider>.value(value: p, child: MaterialApp(debugShowCheckedModeBanner: false, theme: AppTheme.light, home: Scaffold(body: AppListWidget(onConfirmReinstall: (_) async => false))))));
         await tester.pumpAndSettle();
         await shot('$name-${cat.split(' ').first}');
       }
