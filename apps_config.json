@@ -22,7 +22,7 @@
     },
     "Gregario": {
       "category": "Fitness",
-      "needs": "Grupetto on a Peloton",
+      "needs": "Grupetto or a SmartSpin2k",
       "works_on": ["Bike+", "original Bike", "other bikes with a SmartSpin2k"],
       "url": "https://api.github.com/repos/madooroy/Gregario/releases/latest",
       "asset_name": "Gregario.apk",
@@ -31,8 +31,8 @@
     },
     "AfferFree": {
       "category": "Fitness",
-      "works_on": ["Bike+", "original Bike"],
-      "unconfirmed_on": ["Tread"],
+      "works_on": ["Bike+"],
+      "unconfirmed_on": ["original Bike", "Tread"],
       "recommendation_id": "afferfree",
       "url": "https://api.github.com/repos/doudar/AfferFree/releases/latest",
       "asset_name": "AfferFree-0.3.0-test-key.apk",
@@ -58,7 +58,8 @@
     },
     "QZ NordicTrack Treadmill Nightly": {
       "category": "Fitness",
-      "works_on": ["NordicTrack treadmills", "iFIT treadmills"],
+      "needs": "iFIT signed in and running",
+      "works_on": ["newer NordicTrack and iFIT treadmills with the iFIT 3D screen"],
       "url": "https://github.com/cagnulein/qdomyos-zwift/releases/latest/download/android-debug-nordictrack-treadmill.apk",
       "asset_name": "android-debug-nordictrack-treadmill.apk",
       "package_id": "org.cagnulen.qdomyoszwift",
@@ -66,7 +67,8 @@
     },
     "QZ NordicTrack Bike Nightly": {
       "category": "Fitness",
-      "works_on": ["NordicTrack bikes", "iFIT bikes"],
+      "needs": "iFIT signed in and running",
+      "works_on": ["newer NordicTrack and iFIT bikes with the iFIT 3D screen"],
       "url": "https://github.com/cagnulein/qdomyos-zwift/releases/latest/download/android-debug-nordictrack-bike.apk",
       "asset_name": "android-debug-nordictrack-bike.apk",
       "package_id": "org.cagnulen.qdomyoszwift",
@@ -74,7 +76,8 @@
     },
     "QZ NordicTrack Rower Nightly": {
       "category": "Fitness",
-      "works_on": ["NordicTrack rowers", "iFIT rowers"],
+      "needs": "iFIT signed in and running",
+      "works_on": ["newer NordicTrack and iFIT rowers with the iFIT 3D screen"],
       "url": "https://github.com/cagnulein/qdomyos-zwift/releases/latest/download/android-debug-nordictrack-rower.apk",
       "asset_name": "android-debug-nordictrack-rower.apk",
       "package_id": "org.cagnulen.qdomyoszwift",
@@ -82,7 +85,8 @@
     },
     "QZ FitPro Treadmill Nightly": {
       "category": "Fitness",
-      "works_on": ["NordicTrack treadmills", "iFIT treadmills"],
+      "needs": "iFIT fully stopped",
+      "works_on": ["NordicTrack and iFIT treadmills"],
       "url": "https://github.com/cagnulein/qdomyos-zwift/releases/latest/download/android-debug-fitpro-treadmill.apk",
       "asset_name": "android-debug-fitpro-treadmill.apk",
       "package_id": "org.cagnulen.qdomyoszwift",
@@ -90,7 +94,8 @@
     },
     "QZ FitPro Bike Nightly": {
       "category": "Fitness",
-      "works_on": ["NordicTrack bikes", "iFIT bikes"],
+      "needs": "iFIT fully stopped",
+      "works_on": ["NordicTrack and iFIT bikes"],
       "url": "https://github.com/cagnulein/qdomyos-zwift/releases/latest/download/android-debug-fitpro-bike.apk",
       "asset_name": "android-debug-fitpro-bike.apk",
       "package_id": "org.cagnulen.qdomyoszwift",
@@ -98,7 +103,8 @@
     },
     "QZ FitPro Elliptical Nightly": {
       "category": "Fitness",
-      "works_on": ["NordicTrack ellipticals", "iFIT ellipticals"],
+      "needs": "iFIT fully stopped",
+      "works_on": ["NordicTrack and iFIT ellipticals"],
       "url": "https://github.com/cagnulein/qdomyos-zwift/releases/latest/download/android-debug-fitpro-elliptical.apk",
       "asset_name": "android-debug-fitpro-elliptical.apk",
       "package_id": "org.cagnulen.qdomyoszwift",
@@ -106,7 +112,8 @@
     },
     "QZ FitPro Rower Nightly": {
       "category": "Fitness",
-      "works_on": ["NordicTrack rowers", "iFIT rowers"],
+      "needs": "iFIT fully stopped",
+      "works_on": ["NordicTrack and iFIT rowers"],
       "url": "https://github.com/cagnulein/qdomyos-zwift/releases/latest/download/android-debug-fitpro-rower.apk",
       "asset_name": "android-debug-fitpro-rower.apk",
       "package_id": "org.cagnulen.qdomyoszwift",
@@ -402,7 +409,7 @@
     },
     "Plex": {
       "category": "Media & streaming",
-      "needs": "a Plex server for your own media",
+      "needs": "Plex Pass, and a Plex server for your own media",
       "url": "https://downloads.plex.tv/Kepler/kepler-arm64-v8a-googlePlay-10.26.0.2578-6cc7ea1a.apk",
       "asset_name": "kepler-arm64-v8a-googlePlay-10.26.0.2578-6cc7ea1a.apk",
       "package_id": "com.plexapp.android",
