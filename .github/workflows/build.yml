@@ -7,11 +7,8 @@ jobs:
     permissions: {contents: write}
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/checkout@v6
-        with: {repository: doudar/PeloDrive, ref: 681d9ce7, path: pd, persist-credentials: false}
-        continue-on-error: true
       - run: |
-          [ -d pd/usb ] || { rm -rf pd; git clone -q https://github.com/doudar/PeloDrive pd; }
+          mkdir -p out; git clone -q https://github.com/doudar/PeloDrive pd
           cd pd; git checkout -q 681d9ce && git log --oneline -1
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: '21'}
