@@ -60,7 +60,7 @@ step('run app from drive',s2)
 def saves(k):
     def go():
         drive()
-        tap(r'^Details$'); shot(f'details{k}'); tap(r'Open with USB saves'); f=wait(r'PASS|FAIL|failed verification|could not',90); shot(f'saved-run{k}'); assert f and 'PASS' in f[0],f
+        tap(r'^Details$'); shot(f'details{k}'); tap(r'^Open with USB saves$'); f=wait(r'PASS|FAIL|failed verification|could not',90); shot(f'saved-run{k}'); assert f and 'PASS' in f[0],f
         close(); g=wait(r'Saved to USB|No save changes|not',60); shot(f'after-save{k}'); log('note',g)
     return go
 for k in (1,2): step(f'save {k}',saves(k))
@@ -71,12 +71,30 @@ def cut():
     d[old+8192:old+8192+65536]=os.urandom(65536); open('/tmp/b.img','wb').write(d); push('/tmp/b.img')
 step('simulate a save cut off partway',cut)
 def after(): 
-    drive(); tap(r'^Details$'); tap(r'Open with USB saves'); f=wait(r'PASS|failed verification|stopped',90); shot('after-cut'); log('GOT',f and f[0][:200])
+    drive(); tap(r'^Details$'); tap(r'^Open with USB saves$'); f=wait(r'PASS|failed verification|stopped',90); shot('after-cut'); log('GOT',f and f[0][:200])
 step('reopen with saves after the cut',after)
 def plain(): drive(); tap(r'^Open$'); f=wait(r'PASS|FAIL',90); shot('plain-after-cut'); assert f and 'PASS' in f[0]
 step('temporary open still works',plain)
-def kill():
-    log('kill guest',sh("ps -A -o PID,NAME | grep pelodrive")); 
-    log(sh(f'run-as {PK} ls -laR . | head -40')); log('mem',sh(f'dumpsys meminfo {PK}:guest | grep -E "TOTAL|PSS" | head -3'))
-step('storage and memory',kill)
-open('out/logcat.txt','w').write(sh("logcat -d -v time | grep -iE 'pelodrive|FATAL|AndroidRuntime' | tail -400"))
+LC='logcat -d -v time -s PeloDriveUSB:V DirectProbe:V ActivityTaskManager:I AndroidRuntime:E'
+def loop():
+    for poll in (0,1):
+        for k in range(6):
+            drive(); sh('logcat -c'); f=find(r'^Open$'); b=f[1]; t=time.time(); sh(f'input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}')
+            r=''
+            while time.time()-t<100:
+                if poll: nodes()
+                else: time.sleep(.5)
+                m=re.search(r'Direct Probe · (PASS|FAIL \(\d+\))',sh('logcat -d -s DirectProbe:V'))
+                if m: r=m.group(1); break
+            o=sh(LC); d=re.search(r'Displayed .*UsbSlot: (\S+)',o)
+            log('launch',k+1,'screen polling' if poll else 'quiet','->',r or 'no result','after %.1fs'%(time.time()-t),d and d.group(1))
+            if 'FAIL' in r or not r: open(f'out/slow-{poll}-{k}.txt','w').write(o); shot('slow')
+step('repeat launches',loop)
+def realcut():
+    push('pd/.local/direct-probe/PeloDrive.img')
+    for k in (1,2): saves(f'-r{k}')()
+    drive(); tap(r'^Details$'); tap(r'^Open with USB saves$'); wait(r'PASS|FAIL',90); tap(r'^PeloDrive menu|^P$')
+    f=find(r'Close app'); b=f[1]; S.run(['adb','shell',f'input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}; sleep 0.25; am force-stop {PK}']); log('killed right after Close')
+    drive(); tap(r'^Details$'); tap(r'^Open with USB saves$'); f=wait(r'PASS|FAIL|failed verification|stopped',90); shot('killed-mid-save'); log('GOT',f and f[0][:200])
+step('kill PeloDrive during a save',realcut)
+open('out/logcat.txt','w').write(sh(LC))
