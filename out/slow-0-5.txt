@@ -1,0 +1,47 @@
+--------- beginning of main
+--------- beginning of system
+01-02 18:29:41.359 I/PeloDriveUSB(13204): Direct game index verified. 2 files, 1048592 bytes available on demand.
+01-02 18:29:41.375 I/ActivityTaskManager( 1928): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=org.pelodrive.app/.runtime.UsbSlot (has extras)} from uid 10146
+01-02 18:29:41.464 D/PeloDriveUSB(13321): USB guest file adapter ready.
+01-02 18:29:41.471 I/PeloDriveUSB(13321): Verified APK in memory. USB guest Application ready.
+01-02 18:29:41.471 D/PeloDriveUSB(13321): Creating the guest context.
+01-02 18:29:41.473 D/PeloDriveUSB(13321): Guest resources ready.
+01-02 18:29:41.491 D/PeloDriveUSB(13321): Creating the guest context.
+01-02 18:29:41.491 D/PeloDriveUSB(13321): Guest resources ready.
+01-02 18:29:41.521 I/PeloDriveUSB(13321): USB guest resumed.
+01-02 18:29:41.568 I/DirectProbe(13321): Checking Activity and Application · /PeloDrive/<session>
+01-02 18:29:41.569 I/DirectProbe(13321): Checking listFiles · dataES, tiles and maps/indoor
+01-02 18:29:41.587 I/DirectProbe(13321): Checking Deflated hello.txt · length and FileInputStream
+01-02 18:29:41.589 I/DirectProbe(13321): Checking Stored track.bin · 1 MiB streamed byte check
+01-02 18:29:41.630 I/DirectProbe(13321): Checking RandomAccessFile · 128 KiB boundary, EOF and rewind
+01-02 18:29:41.645 I/DirectProbe(13321): Checking Activity and Application · files directory
+01-02 18:29:41.646 I/DirectProbe(13321): Checking files · exclusive create, write, close, read, rename and delete
+01-02 18:29:51.377 W/ActivityTaskManager( 1928): Launch timeout has expired, giving up wake lock!
+01-02 18:30:31.135 E/DirectProbe(13321): FAIL · files · exclusive create, write, close, read, rename and delete · java.io.IOException: I/O error
+01-02 18:30:31.135 I/DirectProbe(13321): Checking Nested save · mkdir, file operations and cleanup
+01-02 18:30:31.138 E/DirectProbe(13321): FAIL · Nested save · mkdir, file operations and cleanup · java.io.IOException: mkdir failed
+01-02 18:30:31.140 I/DirectProbe(13321): Checking Context directories · private and external folders
+01-02 18:30:31.147 E/DirectProbe(13321): FAIL · Context directories · private and external folders · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:30:31.147 I/DirectProbe(13321): Checking Saves · preferences and file agree across launches
+01-02 18:30:31.149 E/DirectProbe(13321): FAIL · Saves · preferences and file agree across launches · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:30:31.149 I/DirectProbe(13321): Checking SQLite · transaction, WAL and independent reader
+01-02 18:30:31.150 E/DirectProbe(13321): FAIL · SQLite · transaction, WAL and independent reader · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:30:31.150 I/DirectProbe(13321): Checking SQLite · no-backup directory, rollback and delete
+01-02 18:30:31.151 E/DirectProbe(13321): FAIL · SQLite · no-backup directory, rollback and delete · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:30:31.151 I/DirectProbe(13321): Checking Expansion · immutable dataES/tiles
+01-02 18:30:31.152 E/DirectProbe(13321): FAIL · Expansion · immutable dataES/tiles · java.io.IOException: Wrong length 0 for hello.txt
+01-02 18:30:31.152 I/DirectProbe(13321): Direct Probe · FAIL (7)
+01-02 18:30:31.152 I/DirectProbe(13321): PASS · Activity and Application · /PeloDrive/<session>
+01-02 18:30:31.152 I/DirectProbe(13321): PASS · listFiles · dataES, tiles and maps/indoor
+01-02 18:30:31.152 I/DirectProbe(13321): PASS · Deflated hello.txt · length and FileInputStream
+01-02 18:30:31.152 I/DirectProbe(13321): PASS · Stored track.bin · 1 MiB streamed byte check
+01-02 18:30:31.152 I/DirectProbe(13321): PASS · RandomAccessFile · 128 KiB boundary, EOF and rewind
+01-02 18:30:31.152 I/DirectProbe(13321): PASS · Activity and Application · files directory
+01-02 18:30:31.152 I/DirectProbe(13321): FAIL · files · exclusive create, write, close, read, rename and delete · java.io.IOException: I/O error
+01-02 18:30:31.152 I/DirectProbe(13321): FAIL · Nested save · mkdir, file operations and cleanup · java.io.IOException: mkdir failed
+01-02 18:30:31.152 I/DirectProbe(13321): FAIL · Context directories · private and external folders · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:30:31.152 I/DirectProbe(13321): FAIL · Saves · preferences and file agree across launches · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:30:31.152 I/DirectProbe(13321): FAIL · SQLite · transaction, WAL and independent reader · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:30:31.152 I/DirectProbe(13321): FAIL · SQLite · no-backup directory, rollback and delete · java.lang.IllegalStateException: Could not create the virtual USB directory.
+01-02 18:30:31.152 I/DirectProbe(13321): FAIL · Expansion · immutable dataES/tiles · java.io.IOException: Wrong length 0 for hello.txt
+01-02 18:30:31.472 I/ActivityTaskManager( 1928): Displayed org.pelodrive.app/.runtime.UsbSlot: +50s87ms

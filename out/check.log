@@ -1,0 +1,188 @@
+android ['10', 'x86_64,x86', '4.14.175-gdbec1739']
+volumes ['private mounted null', 'public:253,80 mounted 0000-0000', 'emulated mounted null', ''] -> 0000-0000
+Performing Streamed Install
+Success
+
+  shot out/01-first-open.png
+  text: PeloDrive | Running (0) | About | Choose a drive | PeloDrive reads FAT32 and exFAT directly, even when Android can’t mount the drive. | Connect a drive to a USB data port, then tap Refresh drives. | Refresh drives | Drive diagnostics | Set up a USB drive | On a computer, copy standalone APKs and any matching OBB files to the drive root or any folder. PeloDrive searches subfolders too. Select the drive and allow US | Android-mounted drives | These drives can also use Android’s storage service. Select one to use Add files or Scan folder, or copy apps to its Library folder from a computer. | SDCARD    ·    0000-0000 | Android/data/org.pelodrive.app/files/PeloDrive/Library
+
+== open drive
+pd/.local/direct-probe/PeloDrive.img: 1 file pushed, 0 skipped. 75.5 MB/s (17891328 bytes in 0.226s)
+
+  shot out/02-drives.png
+  text: PeloDrive | Running (0) | About | Choose a drive | PeloDrive reads FAT32 and exFAT directly, even when Android can’t mount the drive. | PeloDrive.img · SDCARD | Direct USB    ·    Access granted | Open drive | Refresh drives | Drive diagnostics | Set up a USB drive | On a computer, copy standalone APKs and any matching OBB files to the drive root or any folder. PeloDrive searches subfolders too. Select the drive and allow US | Android-mounted drives | These drives can also use Android’s storage service. Select one to use Add files or Scan folder, or copy apps to its Library folder from a computer. | SDCARD    ·    0000-0000 | Android/data/org.pelodrive.app/files/PeloDrive/Library
+tap PeloDrive.img · SDCARD
+  shot out/03-library.png
+  text: PeloDrive | Running (0) | About | exFAT test image · PELO TEST | Direct USB connected    ·    6.9 MiB free | Drive diagnostics | Refresh | Change drive | USB library | 1 app | Open keeps changes in memory until you close the app. For USB saves, choose Details. | D | Details | Direct Probe | Ready on USB | Open
+RESULT open drive ok
+
+== run app from drive
+tap Direct Probe
+  shot out/04-temporary.png
+  text: Direct Probe · FAIL (4) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap P
+  shot out/05-menu.png
+  text: PeloDrive | Switch apps without closing this one. Closing may lose unsaved work. | RUNNING APPS | KEEP OPEN | CLOSE APP
+tap CLOSE APP
+  shot out/06-closed.png
+  text: PeloDrive | Running (1) | About | exFAT test image · PELO TEST | Direct USB connected    ·    6.9 MiB free | Drive diagnostics | Refresh | Change drive | USB library | 1 app | Open keeps changes in memory until you close the app. For USB saves, choose Details. | D | Details | Direct Probe | Closing… | Running apps
+RESULT run app from drive ok
+
+== save 1
+tap PeloDrive.img · SDCARD
+tap Details
+  shot out/07-details1.png
+  text: Back | PeloDrive | Running (0) | About | D | Direct Probe | Version 1.0 | Ready on USB | Open starts a temporary session. Open with USB saves restores this app’s files and writes them to two prepared save slots when the app closes. Keep the drive co | Open | Open with USB saves | One app per pair of slots · Up to 32 MiB of changes · Saves are readable by anyone with the drive. | Prepare empty slots on a computer with the included script. | python tests/prepare_saves.py DRIVE_ROOT --size-mib 33 | Package | org.example.directprobe | APK file | TEST.APK | APK size | 28.4 KiB | APK SHA-256 | 3121a6ef9b31196b567b343237a7ff119df2b7567451761ecf309ae57c01bf31 | Signing certificate SHA-256 | 4abc4d7563a1123054d53bb3ce002f93fd430ba4344f40053000ea1f88a32f85
+tap Open with USB saves
+  shot out/08-saved-run1.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap P
+  shot out/09-menu.png
+  text: PeloDrive | Switch apps without closing this one. Closing may lose unsaved work. | RUNNING APPS | KEEP OPEN | CLOSE APP
+tap CLOSE APP
+  shot out/10-after-save1.png
+  text: PeloDrive | Running (1) | About | exFAT test image · PELO TEST | Direct USB connected    ·    6.9 MiB free | Drive diagnostics | Refresh | Change drive | USB library | 1 app | Open keeps changes in memory until you close the app. For USB saves, choose Details. | D | Details | Direct Probe | Saving to USB… | Running apps | Saving to USB. Keep the drive connected.
+note None
+RESULT save 1 ok
+
+== save 2
+tap PeloDrive.img · SDCARD
+tap Details
+  shot out/11-details2.png
+  text: Back | PeloDrive | Running (0) | About | D | Direct Probe | Version 1.0 | Ready on USB | Open starts a temporary session. Open with USB saves restores this app’s files and writes them to two prepared save slots when the app closes. Keep the drive co | Open | Open with USB saves | One app per pair of slots · Up to 32 MiB of changes · Saves are readable by anyone with the drive. | Prepare empty slots on a computer with the included script. | python tests/prepare_saves.py DRIVE_ROOT --size-mib 33 | Package | org.example.directprobe | APK file | TEST.APK | APK size | 28.4 KiB | APK SHA-256 | 3121a6ef9b31196b567b343237a7ff119df2b7567451761ecf309ae57c01bf31 | Signing certificate SHA-256 | 4abc4d7563a1123054d53bb3ce002f93fd430ba4344f40053000ea1f88a32f85
+tap Open with USB saves
+  shot out/12-saved-run2.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap P
+  shot out/13-menu.png
+  text: PeloDrive | Switch apps without closing this one. Closing may lose unsaved work. | RUNNING APPS | KEEP OPEN | CLOSE APP
+tap CLOSE APP
+  shot out/14-after-save2.png
+  text: PeloDrive | Running (1) | About | exFAT test image · PELO TEST | Direct USB connected    ·    6.9 MiB free | Drive diagnostics | Refresh | Change drive | USB library | 1 app | Open keeps changes in memory until you close the app. For USB saves, choose Details. | D | Details | Direct Probe | Saving to USB… | Running apps | Saving to USB. Keep the drive connected.
+note None
+RESULT save 2 ok
+
+== simulate a save cut off partway
+revisions on drive [(0, 1134592), (0, 5328896)]
+/tmp/b.img: 1 file pushed, 0 skipped. 152.0 MB/s (17891328 bytes in 0.112s)
+
+RESULT simulate a save cut off partway ok
+
+== reopen with saves after the cut
+tap PeloDrive.img · SDCARD
+tap Details
+tap Open with USB saves
+  shot out/15-after-cut.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+GOT Direct Probe · FAIL (7)
+PASS · Activity and Application · /PeloDrive/<session>
+PASS · listFiles · dataES, tiles and maps/indoor
+PASS · Deflated hello.txt · length and FileInputStream
+PASS · Stored tra
+RESULT reopen with saves after the cut ok
+
+== temporary open still works
+tap PeloDrive.img · SDCARD
+tap Open
+  shot out/16-plain-after-cut.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+RESULT temporary open still works ok
+
+== repeat launches
+tap PeloDrive.img · SDCARD
+launch 1 quiet -> FAIL (7) after 48.3s None
+  shot out/17-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap PeloDrive.img · SDCARD
+launch 2 quiet -> FAIL (7) after 50.4s None
+  shot out/18-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap PeloDrive.img · SDCARD
+launch 3 quiet -> FAIL (7) after 50.4s +50s88ms
+  shot out/19-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap PeloDrive.img · SDCARD
+launch 4 quiet -> FAIL (7) after 50.3s +50s7ms
+  shot out/20-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap PeloDrive.img · SDCARD
+launch 5 quiet -> FAIL (7) after 50.3s +50s29ms
+  shot out/21-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap PeloDrive.img · SDCARD
+launch 6 quiet -> FAIL (7) after 50.3s +50s87ms
+  shot out/22-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap PeloDrive.img · SDCARD
+launch 1 screen polling -> FAIL (7) after 51.5s +50s117ms
+  shot out/23-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap PeloDrive.img · SDCARD
+launch 2 screen polling -> FAIL (7) after 49.4s +49s54ms
+  shot out/24-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap PeloDrive.img · SDCARD
+launch 3 screen polling -> FAIL (7) after 51.1s +49s725ms
+  shot out/25-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap PeloDrive.img · SDCARD
+launch 4 screen polling -> FAIL (7) after 49.5s +49s266ms
+  shot out/26-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap PeloDrive.img · SDCARD
+launch 5 screen polling -> FAIL (7) after 50.5s +50s146ms
+  shot out/27-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap PeloDrive.img · SDCARD
+launch 6 screen polling -> FAIL (7) after 50.5s +50s99ms
+  shot out/28-slow.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+RESULT repeat launches ok
+
+== kill PeloDrive during a save
+pd/.local/direct-probe/PeloDrive.img: 1 file pushed, 0 skipped. 178.9 MB/s (17891328 bytes in 0.095s)
+
+tap PeloDrive.img · SDCARD
+tap Details
+  shot out/29-details-r1.png
+  text: Back | PeloDrive | Running (0) | About | D | Direct Probe | Version 1.0 | Ready on USB | Open starts a temporary session. Open with USB saves restores this app’s files and writes them to two prepared save slots when the app closes. Keep the drive co | Open | Open with USB saves | One app per pair of slots · Up to 32 MiB of changes · Saves are readable by anyone with the drive. | Prepare empty slots on a computer with the included script. | python tests/prepare_saves.py DRIVE_ROOT --size-mib 33 | Package | org.example.directprobe | APK file | TEST.APK | APK size | 28.4 KiB | APK SHA-256 | 3121a6ef9b31196b567b343237a7ff119df2b7567451761ecf309ae57c01bf31 | Signing certificate SHA-256 | 4abc4d7563a1123054d53bb3ce002f93fd430ba4344f40053000ea1f88a32f85
+tap Open with USB saves
+  shot out/30-saved-run-r1.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap P
+  shot out/31-menu.png
+  text: PeloDrive | Switch apps without closing this one. Closing may lose unsaved work. | RUNNING APPS | KEEP OPEN | CLOSE APP
+tap CLOSE APP
+  shot out/32-after-save-r1.png
+  text: PeloDrive | Running (1) | About | exFAT test image · PELO TEST | Direct USB connected    ·    6.9 MiB free | Drive diagnostics | Refresh | Change drive | USB library | 1 app | Open keeps changes in memory until you close the app. For USB saves, choose Details. | D | Details | Direct Probe | Saving to USB… | Running apps | Saving to USB. Keep the drive connected.
+note None
+tap PeloDrive.img · SDCARD
+tap Details
+  shot out/33-details-r2.png
+  text: Back | PeloDrive | Running (0) | About | D | Direct Probe | Version 1.0 | Ready on USB | Open starts a temporary session. Open with USB saves restores this app’s files and writes them to two prepared save slots when the app closes. Keep the drive co | Open | Open with USB saves | One app per pair of slots · Up to 32 MiB of changes · Saves are readable by anyone with the drive. | Prepare empty slots on a computer with the included script. | python tests/prepare_saves.py DRIVE_ROOT --size-mib 33 | Package | org.example.directprobe | APK file | TEST.APK | APK size | 28.4 KiB | APK SHA-256 | 3121a6ef9b31196b567b343237a7ff119df2b7567451761ecf309ae57c01bf31 | Signing certificate SHA-256 | 4abc4d7563a1123054d53bb3ce002f93fd430ba4344f40053000ea1f88a32f85
+tap Open with USB saves
+  shot out/34-saved-run-r2.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+tap P
+  shot out/35-menu.png
+  text: PeloDrive | Switch apps without closing this one. Closing may lose unsaved work. | RUNNING APPS | KEEP OPEN | CLOSE APP
+tap CLOSE APP
+  shot out/36-after-save-r2.png
+  text: PeloDrive | Running (1) | About | exFAT test image · PELO TEST | Direct USB connected    ·    6.9 MiB free | Drive diagnostics | Refresh | Change drive | USB library | 1 app | Open keeps changes in memory until you close the app. For USB saves, choose Details. | D | Details | Direct Probe | Saving to USB… | Running apps | Saving to USB. Keep the drive connected.
+note None
+tap PeloDrive.img · SDCARD
+tap Details
+tap Open with USB saves
+tap P
+killed right after Close
+tap PeloDrive.img · SDCARD
+tap Details
+tap Open with USB saves
+  shot out/37-killed-mid-save.png
+  text: Direct Probe · FAIL (7) / PASS · Activity and Application · /PeloDrive/<session> / PASS · listFiles · dataES, tiles and maps/indoor / PASS · Deflated hello.txt  | P
+GOT Direct Probe · FAIL (7)
+PASS · Activity and Application · /PeloDrive/<session>
+PASS · listFiles · dataES, tiles and maps/indoor
+PASS · Deflated hello.txt · length and FileInputStream
+PASS · Stored tra
+RESULT kill PeloDrive during a save ok
